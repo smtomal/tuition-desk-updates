@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/smtomal/tuition-desk-updates/releases/download/v1.1/app-release.apk",
+  "sha256": "81ab8a9393c568e1e3be8f12e97fae76ecab743a71a0ebd91aa1f967c295e262",
+  "releaseNotes": "Bug fixes, UI improvements, and in-app update support.",
+  "mandatory": false
+}
