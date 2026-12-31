@@ -1,8 +1,9 @@
+
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/smtomal/tuition-desk-updates/releases/download/v1.1/app-release.apk",
-  "sha256": "81ab8a9393c568e1e3be8f12e97fae76ecab743a71a0ebd91aa1f967c295e262",
-  "releaseNotes": "Bug fixes, UI improvements, and in-app update support.",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/smtomal/tuition-desk-updates/releases/download/v1.2/app-release.apk",
+  "sha256": "2ac8c112ffeefcec4173bb47ea4ea9fd7c5c1489ad9dfde3a3b13d4b83d760a0",
+  "releaseNotes": "Bug fixes, payment tracking improvements, Payment For support, Edit/Delete Payments, and Settings update improvements.",
   "mandatory": false
 }
