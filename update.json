@@ -1,9 +1,9 @@
 
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/smtomal/tuition-desk-updates/releases/download/v1.2/app-release.apk",
-  "sha256": "2ac8c112ffeefcec4173bb47ea4ea9fd7c5c1489ad9dfde3a3b13d4b83d760a0",
-  "releaseNotes": "Bug fixes, payment tracking improvements, Payment For support, Edit/Delete Payments, and Settings update improvements.",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/smtomal/tuition-desk-updates/releases/download/v1.3/app-release.apk",
+  "sha256": "85cbcdf716fc59458964e7bd58086bd8c14261e1cda62696c49d3323e383bfcf",
+  "releaseNotes": "Glassmorphism navigation improvements for Light and Dark themes, smoother navigation animations, improved toast message positioning and duration, and Add Student form scrolling bug fix.",
   "mandatory": false
 }
